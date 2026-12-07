@@ -33,6 +33,7 @@ Input is normalized before it is validated:
 | GET | /healthz | handleHealth | Liveness probe that returns 200 with a status of ok while the process can serve requests. |
 | GET | /labels | handleListTags | Returns all tags as a JSON object with a "tags" key and 200 OK. |
 | GET | /notes | handleListNotes | Lists notes, filtered by the tag, q, sort, pinned, offset, and limit query parameters, and returns 200 OK; invalid offset, limit, or pinned values produce an error response. |
+| GET | /notes/count | handleCountNotes | Returns {"count": n} with the number of notes matching the same filters as GET /notes, returning 200 or 400 for invalid query parameters. |
 | GET | /notes/pinned | handlePinnedNotes | Lists only pinned notes as a page with HTTP 200. |
 | GET | /notes/{id} | handleGetNote | Returns the note with the given id as JSON with 200 OK. |
 | GET | /notes/{id}/tags | handleNoteTags | Returns the tags of the note with the given id as JSON with HTTP 200, or an error status if the note is not found. |
