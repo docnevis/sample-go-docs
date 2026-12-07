@@ -2,9 +2,9 @@
   "version": 1,
   "sources": {
     "github.com/docnevis/sample-go": {
-      "commit": "168be2043a010c0f7f64248d0fec21b40b3ae91b",
-      "facts_sha256": "d661fd5fcf1fbbe9f0fe85c186e3ee1401e0ac537fb2a1cfac6edc344fd54545",
-      "synced_at": "2026-12-07T10:56:05+00:00"
+      "commit": "c98107c6a5625d2ef4b05136627a6e8522cbb275",
+      "facts_sha256": "6961b0928c5187ea169593932e5e86aa16dc323dea8de2ff1cce12267b2dffeb",
+      "synced_at": "2026-12-07T11:19:08+00:00"
     }
   }
 }
