@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "decisions": [
+    {
+      "doc": "docs/development.md",
+      "kind": "incomplete",
+      "fact_type": "make_target",
+      "names": [
+        "all",
+        "build",
+        "clean",
+        "run"
+      ],
+      "block": "929228818b34ef45",
+      "reason": "The list is under \"Testing and checks\" and only covers the check targets (fmt, vet, test, race). `all` is already described right after it in line 37. `build`, `clean` and `run` aren't checks, so they don't belong in this list.",
+      "by": "claude-opus-5-5",
+      "date": "2026-11-05"
+    },
+    {
+      "doc": "docs/development.md",
+      "kind": "incomplete",
+      "fact_type": "make_target",
+      "names": [
+        "clean",
+        "cover",
+        "run"
+      ],
+      "block": "bba2a9973ddcc80e",
+      "reason": "Line 37 accurately describes `make all`, which depends on `vet test build`, and correctly notes that `fmt` and `race` are not included. Those are the checks listed above it. `clean` and `run` are not checks. The facts give `cover` only as `mkdir -p bin`, which is not enough to describe it as a check here. The sentence is not meant to list every target.",
+      "by": "claude-opus-5-5",
+      "date": "2026-11-05"
+    }
+  ]
+}
